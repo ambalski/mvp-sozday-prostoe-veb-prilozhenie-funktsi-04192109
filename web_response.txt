@@ -1,0 +1,573 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ÐÑÐ¸Ð¼Ð¸ÑÐ¸ÑÐµÐ»ÑÐ½Ð°Ñ â ÐÐ-Ð¿ÑÐ¸ÑÐ¾Ð»Ð¾Ð³ Ð¾Ð½Ð»Ð°Ð¹Ð½. Ð Ð°Ð·Ð±ÐµÑÐµÐ¼ ÐºÐ¾Ð½ÑÐ»Ð¸ÐºÑ, ÐµÑÐ»Ð¸ Ð²Ñ Ð¿Ð¾ÑÑÐ¾ÑÐ¸Ð»Ð¸ÑÑ</title>
+    <meta name="description"
+        content="ÐÐ-Ð¿ÑÐ¸ÑÐ¾Ð»Ð¾Ð³ Ð¾Ð½Ð»Ð°Ð¹Ð½, ÐºÐ¾ÑÐ¾ÑÑÐ¹ Ð¿Ð¾Ð¼Ð¾Ð³Ð°ÐµÑ Ð¿Ð°ÑÐ°Ð¼ ÑÐ¿Ð¾ÐºÐ¾Ð¹Ð½Ð¾ ÑÐ°Ð·Ð¾Ð±ÑÐ°ÑÑ ÐºÐ¾Ð½ÑÐ»Ð¸ÐºÑ, ÐµÑÐ»Ð¸ Ð²Ñ Ð¿Ð¾ÑÑÐ¾ÑÐ¸Ð»Ð¸ÑÑ. Ð¡Ð¸ÑÑÐµÐ¼Ð° Ð¿ÐµÑÐµÐ²Ð¾Ð´Ð¸Ñ ÑÐ¼Ð¾ÑÐ¸Ð¸ Ð² ÑÐ¼ÑÑÐ»Ñ Ð¸ Ð¿Ð¾Ð´ÑÐºÐ°Ð·ÑÐ²Ð°ÐµÑ, ÐºÐ°Ðº Ð¿Ð¾Ð¼Ð¸ÑÐ¸ÑÑÑÑ.">
+    <meta name="keywords" content="Ð¿ÑÐ¸ÑÐ¾Ð»Ð¾Ð³ Ð¾Ð½Ð»Ð°Ð¹Ð½, Ð¸Ð¸ Ð¿ÑÐ¸ÑÐ¾Ð»Ð¾Ð³, Ð¿Ð¾Ð¼Ð¸ÑÐ¸ÑÑÑÑ, Ð¿Ð¾ÑÑÐ¾ÑÐ¸Ð»Ð¸ÑÑ, ÑÐ°Ð·Ð±Ð¾Ñ ÐºÐ¾Ð½ÑÐ»Ð¸ÐºÑÐ°, Ð¼ÐµÐ´Ð¸Ð°ÑÐ¾Ñ">
+    <link rel="canonical" href="https://primiri.online/">
+    <link rel="icon" type="image/png" href="favicon.png">
+    <link rel="apple-touch-icon" href="apple-touch-icon.png">
+    <meta name="theme-color" content="#0f172a">
+    <meta name="yandex-verification" content="XXXXXXXXXXXXXXXX">
+    
+    <!-- Open Graph -->
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://primiri.online/">
+    <meta property="og:title" content="ÐÑÐ¸Ð¼Ð¸ÑÐ¸ÑÐµÐ»ÑÐ½Ð°Ñ â ÐÐ-Ð¿ÑÐ¸ÑÐ¾Ð»Ð¾Ð³ Ð¾Ð½Ð»Ð°Ð¹Ð½">
+    <meta property="og:description" content="ÐÐ-Ð¿ÑÐ¸ÑÐ¾Ð»Ð¾Ð³ Ð¾Ð½Ð»Ð°Ð¹Ð½, ÐºÐ¾ÑÐ¾ÑÑÐ¹ Ð¿Ð¾Ð¼Ð¾Ð³Ð°ÐµÑ Ð¿Ð°ÑÐ°Ð¼ ÑÐ¿Ð¾ÐºÐ¾Ð¹Ð½Ð¾ ÑÐ°Ð·Ð¾Ð±ÑÐ°ÑÑ ÐºÐ¾Ð½ÑÐ»Ð¸ÐºÑ, ÐµÑÐ»Ð¸ Ð²Ñ Ð¿Ð¾ÑÑÐ¾ÑÐ¸Ð»Ð¸ÑÑ. ÐÐ¾Ð´ÑÐºÐ°Ð¶ÐµÐ¼, ÐºÐ°Ðº Ð¿Ð¾Ð¼Ð¸ÑÐ¸ÑÑÑÑ.">
+    <meta property="og:image" content="https://primiri.online/hero.png">
+    <meta property="og:locale" content="ru_RU">
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="ÐÑÐ¸Ð¼Ð¸ÑÐ¸ÑÐµÐ»ÑÐ½Ð°Ñ â ÐÐ-Ð¿ÑÐ¸ÑÐ¾Ð»Ð¾Ð³ Ð¾Ð½Ð»Ð°Ð¹Ð½">
+    <meta name="twitter:description" content="ÐÐ-Ð¿ÑÐ¸ÑÐ¾Ð»Ð¾Ð³ Ð¾Ð½Ð»Ð°Ð¹Ð½, ÐºÐ¾ÑÐ¾ÑÑÐ¹ Ð¿Ð¾Ð¼Ð¾Ð³Ð°ÐµÑ Ð¿Ð°ÑÐ°Ð¼ ÑÐ¿Ð¾ÐºÐ¾Ð¹Ð½Ð¾ ÑÐ°Ð·Ð¾Ð±ÑÐ°ÑÑ ÐºÐ¾Ð½ÑÐ»Ð¸ÐºÑ, ÐµÑÐ»Ð¸ Ð²Ñ Ð¿Ð¾ÑÑÐ¾ÑÐ¸Ð»Ð¸ÑÑ. ÐÐ¾Ð´ÑÐºÐ°Ð¶ÐµÐ¼, ÐºÐ°Ðº Ð¿Ð¾Ð¼Ð¸ÑÐ¸ÑÑÑÑ.">
+    <meta name="twitter:image" content="https://primiri.online/hero.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+
+    <!-- JSON-LD Schema.org -->
+    <script type="application/ld+json">
+    [
+      {
+        "@context": "https://schema.org",
+        "@type": "WebApplication",
+        "name": "ÐÑÐ¸Ð¼Ð¸ÑÐ¸ÑÐµÐ»ÑÐ½Ð°Ñ",
+        "url": "https://primiri.online",
+        "description": "ÐÐ-Ð¿ÑÐ¸ÑÐ¾Ð»Ð¾Ð³ Ð¾Ð½Ð»Ð°Ð¹Ð½, ÐºÐ¾ÑÐ¾ÑÑÐ¹ Ð¿Ð¾Ð¼Ð¾Ð³Ð°ÐµÑ Ð¿Ð°ÑÐ°Ð¼ ÑÐ¿Ð¾ÐºÐ¾Ð¹Ð½Ð¾ ÑÐ°Ð·Ð¾Ð±ÑÐ°ÑÑ ÐºÐ¾Ð½ÑÐ»Ð¸ÐºÑ, ÐµÑÐ»Ð¸ Ð²Ñ Ð¿Ð¾ÑÑÐ¾ÑÐ¸Ð»Ð¸ÑÑ. Ð¡Ð¸ÑÑÐµÐ¼Ð° Ð¿ÐµÑÐµÐ²Ð¾Ð´Ð¸Ñ ÑÐ¼Ð¾ÑÐ¸Ð¸ Ð² ÑÐ¼ÑÑÐ»Ñ Ð¸ Ð¿Ð¾Ð´ÑÐºÐ°Ð·ÑÐ²Ð°ÐµÑ, ÐºÐ°Ðº Ð¿Ð¾Ð¼Ð¸ÑÐ¸ÑÑÑÑ.",
+        "applicationCategory": "HealthApplication",
+        "operatingSystem": "All",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "RUB"
+        }
+      },
+      {
+        "@context": "https://schema.org",
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Ð­ÑÐ¾ Ð·Ð°Ð¼ÐµÐ½Ð° Ð¿ÑÐ¸ÑÐ¾Ð»Ð¾Ð³Ð°?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ÐÐµÑ, ÑÑÐ¾ Ð¸Ð½ÑÑÑÑÐ¼ÐµÐ½Ñ Ð¼ÐµÐ´Ð¸Ð°ÑÐ¸Ð¸ Ð´Ð»Ñ Ð¿Ð°Ñ. ÐÐ½ Ð¿Ð¾Ð¼Ð¾Ð³Ð°ÐµÑ ÑÑÑÑÐºÑÑÑÐ¸ÑÐ¾Ð²Ð°ÑÑ ÐºÐ¾Ð½ÑÐ»Ð¸ÐºÑ Ð¸ Ð²ÑÐ¹ÑÐ¸ Ð¸Ð· ÑÐ¼Ð¾ÑÐ¸Ð¾Ð½Ð°Ð»ÑÐ½Ð¾Ð³Ð¾ ÑÑÐ¿Ð¸ÐºÐ°, Ð½Ð¾ Ð½Ðµ Ð·Ð°Ð¼ÐµÐ½ÑÐµÑ Ð¿ÑÐ¾ÑÐµÑÑÐ¸Ð¾Ð½Ð°Ð»ÑÐ½ÑÑ ÑÐµÑÐ°Ð¿Ð¸Ñ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Ð­ÑÐ¾ Ð°Ð½Ð¾Ð½Ð¸Ð¼Ð½Ð¾?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ÐÐ°, Ð¼Ñ Ð½Ðµ ÑÑÐµÐ±ÑÐµÐ¼ ÑÐµÐ³Ð¸ÑÑÑÐ°ÑÐ¸Ð¸ Ð¸ Ð½Ðµ ÑÑÐ°Ð½Ð¸Ð¼ Ð¿ÐµÑÐµÐ¿Ð¸ÑÐºÑ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Ð§ÑÐ¾ ÐµÑÐ»Ð¸ Ð¿Ð°ÑÑÐ½ÑÑ Ð½Ðµ ÑÐ¾ÑÐµÑ ÑÑÐ°ÑÑÐ²Ð¾Ð²Ð°ÑÑ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ÐÐ°Ð¶Ð´ÑÐ¹ ÑÑÐ°ÑÑÐ½Ð¸Ðº Ð¿ÑÐ¾ÑÐ¾Ð´Ð¸Ñ ÑÐ²Ð¾Ñ ÑÑÐ¾ÑÐ¾Ð½Ñ Ð½ÐµÐ·Ð°Ð²Ð¸ÑÐ¸Ð¼Ð¾. ÐÐ°ÑÑÐ½ÑÑÑ Ð¾ÑÐ¿ÑÐ°Ð²Ð»ÑÐµÑÑÑ Ð¾ÑÐ´ÐµÐ»ÑÐ½Ð°Ñ ÑÑÑÐ»ÐºÐ°, Ð¾Ð½ Ð¼Ð¾Ð¶ÐµÑ Ð¿ÑÐ¾Ð¹ÑÐ¸ Ð² ÑÐ´Ð¾Ð±Ð½Ð¾Ðµ Ð²ÑÐµÐ¼Ñ."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Ð­ÑÐ¾ Ð¿Ð»Ð°ÑÐ½Ð¾?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "ÐÐ°Ð·Ð¾Ð²ÑÐ¹ ÑÐ°Ð·Ð±Ð¾Ñ ÐºÐ¾Ð½ÑÐ»Ð¸ÐºÑÐ° Ð±ÐµÑÐ¿Ð»Ð°ÑÐ½ÑÐ¹."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "Ð Ð°Ð±Ð¾ÑÐ°ÐµÑ Ð»Ð¸ Ð´Ð»Ñ Ð´ÑÑÐ³Ð¸Ñ ÐºÐ¾Ð½ÑÐ»Ð¸ÐºÑÐ¾Ð², Ð½Ðµ ÑÐ¾Ð»ÑÐºÐ¾ Ð¿Ð°Ñ?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Ð¡ÐµÑÐ²Ð¸Ñ ÑÐ°Ð·ÑÐ°Ð±Ð¾ÑÐ°Ð½ ÑÐ¿ÐµÑÐ¸Ð°Ð»ÑÐ½Ð¾ Ð´Ð»Ñ Ð¿Ð°Ñ, Ð½Ð¾ Ð¼ÐµÑÐ°Ð½Ð¸ÐºÐ° Ð¿Ð¾Ð´ÑÐ¾Ð´Ð¸Ñ Ð´Ð»Ñ Ð»ÑÐ±ÑÑ Ð´Ð²ÑÑÑÐ¾ÑÐ¾Ð½Ð½Ð¸Ñ ÐºÐ¾Ð½ÑÐ»Ð¸ÐºÑÐ¾Ð²."
+            }
+          }
+        ]
+      }
+    ]
+    </script>
+
+    <!-- Yandex.Metrika counter -->
+    <script type="text/javascript">
+        (function(m,e,t,r,i,k,a){
+            m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};
+            m[i].l=1*new Date();
+            for (var j = 0; j < document.scripts.length; j++) {if (document.scripts[j].src === r) { return; }}
+            k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)
+        })(window, document,'script','https://mc.yandex.ru/metrika/tag.js?id=108613155', 'ym');
+
+        ym(108613155, 'init', {ssr:true, webvisor:true, clickmap:true, ecommerce:"dataLayer", referrer: document.referrer, url: location.href, accurateTrackBounce:true, trackLinks:true});
+    </script>
+    <noscript><div><img src="https://mc.yandex.ru/watch/108613155" style="position:absolute; left:-9999px;" alt="" /></div></noscript>
+    <!-- /Yandex.Metrika counter -->
+</head>
+
+<body>
+    <!-- Floating particles background -->
+    <div class="particles" id="particles"></div>
+
+    <!-- Navigation -->
+    <nav class="nav" id="nav">
+        <div class="nav-inner">
+            <a href="#" class="nav-logo">
+                <img src="logo.png" alt="ÐÑÐ¸Ð¼Ð¸ÑÐ¸ÑÐµÐ»ÑÐ½Ð°Ñ" class="nav-logo-img">
+                <span class="nav-logo-text">ÐÑÐ¸Ð¼Ð¸ÑÐ¸ÑÐµÐ»ÑÐ½Ð°Ñ</span>
+            </a>
+            <div class="nav-links">
+                <a href="#how-it-works">ÐÐ°Ðº ÑÑÐ¾ ÑÐ°Ð±Ð¾ÑÐ°ÐµÑ</a>
+                <a href="#offer">ÐÐ¾ÑÐµÐ¼Ñ ÑÑÐ¾ Ð¿Ð¾Ð¼Ð¾Ð³Ð°ÐµÑ</a>
+                <a href="#faq">ÐÐ¾Ð¿ÑÐ¾ÑÑ</a>
+            </div>
+            <a href="#" class="nav-cta" onclick="createSession(event)">
+                <span class="nav-cta-desktop">ÐÐ°ÑÐ°ÑÑ ÑÐ°Ð·Ð±Ð¾Ñ</span>
+                <span class="nav-cta-mobile">ÐÐ°ÑÐ°ÑÑ</span>
+            </a>
+        </div>
+    </nav>
+
+    <main>
+    <!-- Hero Section -->
+    <section class="hero" id="hero">
+        <div class="hero-glow"></div>
+        <div class="hero-content center-focus">
+            
+            <div class="float-card float-card-1">
+                <p>â Ð¯ ÑÑÐ°ÑÐ°ÑÑÑ, Ð½Ð¾ Ð¿Ð°ÑÑÐ½ÐµÑ Ð½Ðµ ÑÐµÐ½Ð¸Ñ ð©</p>
+                <div class="float-card-translated" style="color: var(--color-accent) !important;">
+                    <span class="float-card-emoji">ð¤¡</span>
+                    Ð¢Ñ Ð½Ðµ Ð·Ð°ÑÐ»ÑÐ¶Ð¸Ð²Ð°ÐµÑÑ ÑÐ°ÐºÐ¾Ð³Ð¾ Ð¾ÑÐ½Ð¾ÑÐµÐ½Ð¸Ñâ¦
+                </div>
+            </div>
+
+            <div class="float-card float-card-2">
+                <p>â ÐÑ ÑÐ½Ð¾Ð²Ð° Ð¿Ð¾ÑÑÐ¾ÑÐ¸Ð»Ð¸ÑÑ Ð¸Ð·-Ð·Ð° Ð¼ÐµÐ»Ð¾ÑÐ¸ ð</p>
+                <div class="float-card-translated" style="color: var(--color-accent) !important;">
+                    <span class="float-card-emoji">ð¥</span>
+                    ÐÐ½ Ð¿Ð¾ÑÑÑÐ¿Ð¸Ð» Ð½ÐµÐ¿ÑÐ°Ð²Ð¸Ð»ÑÐ½Ð¾ Ð¿Ð¾ Ð¾ÑÐ½Ð¾ÑÐµÐ½Ð¸Ñ Ðº ÑÐµÐ±Ðµâ¦
+                </div>
+            </div>
+
+            <h1 class="hero-title hero-title-gradient">
+                ÐÑÐµÐºÑÐ°ÑÐ¸ Ð¸ÑÐ¿Ð¾Ð»ÑÐ·Ð¾Ð²Ð°ÑÑ ChatGPT<br>Ð´Ð»Ñ Ð¾ÑÐ½Ð¾ÑÐµÐ½Ð¸Ð¹
+            </h1>
+            <p class="hero-subtitle">
+                <span class="block-line">ÐÐµÐ²Ð¾Ð·Ð¼Ð¾Ð¶Ð½Ð¾ Ð¿Ð¾Ð¼Ð¸ÑÐ¸ÑÑÑÑ Ñ ÑÐµÐ»Ð¾Ð²ÐµÐºÐ¾Ð¼, ÐµÑÐ»Ð¸ ÑÑ Ð²ÑÑ Ð²ÑÐµÐ¼Ñ Ð¿ÑÐ°Ð².</span>
+                <span class="block-line">ÐÐ¾Ð»ÑÐ·ÑÐ¹ÑÑ Ð¿ÑÐ°Ð²Ð¸Ð»ÑÐ½ÑÐ¼ Ð¸Ð½ÑÑÑÑÐ¼ÐµÐ½ÑÐ¾Ð¼.</span>
+            </p>
+            <div class="hero-actions center-actions">
+                <a href="#" class="btn btn-primary" id="hero-cta" onclick="createSession(event)">
+                    <span>ÐÐ°ÑÐ°ÑÑ ÑÐ°Ð·Ð±Ð¾Ñ ÐºÐ¾Ð½ÑÐ»Ð¸ÐºÑÐ°</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pains -->
+    <section class="section section-pains" id="pains">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">ÐÐ½Ð°ÐºÐ¾Ð¼Ð°Ñ ÑÐ¸ÑÑÐ°ÑÐ¸Ñ?</h2>
+            </div>
+            <div class="pains-grid">
+                <div class="pain-card">
+                    <div class="pain-icon"><img src="assets/images/angel_demon.png" alt="ÐÐ½Ð³ÐµÐ» Ð¸ ÐÐµÐ¼Ð¾Ð½"></div>
+                    <p>ÐÐµÐ¹ÑÐ¾Ð½ÐºÐ¸ Ð´Ð°ÑÑ Ð´ÐµÐ»ÑÐ½ÑÐµ ÑÐ¾Ð²ÐµÑÑ, Ð½Ð¾ Ð¾ÑÐ½Ð¾ÑÐµÐ½Ð¸Ñ Ð¾Ñ Ð½Ð¸Ñ ÑÐ¾Ð»ÑÐºÐ¾ ÑÑÐ¶Ðµ?</p>
+                </div>
+                <div class="pain-card">
+                    <div class="pain-icon"><img src="assets/images/six_robots.png" alt="Ð¨ÐµÑÑÑ ÑÐ¾Ð±Ð¾ÑÐ¾Ð²"></div>
+                    <p>ÐÐ-Ð¿ÑÐ¸ÑÐ¾Ð»Ð¾Ð³Ð¸ Ð¸ ÑÐ°Ñ-Ð±Ð¾ÑÑ ÑÐ¾Ð²ÐµÑÑÑÑ ÑÐ¾Ð»ÑÐºÐ¾ ÑÐ°Ð±Ð»Ð¾Ð½Ð½ÑÑ ÑÐ¸Ð³Ð½Ñ?</p>
+                </div>
+                <div class="pain-card">
+                    <div class="pain-icon"><img src="assets/images/brick_wall.png" alt="Ð¡ÑÐµÐ½Ð°"></div>
+                    <p>Ð¢Ñ Ð¾ÑÐµÐ½Ñ ÑÐ¾ÑÐµÑÑ Ð¿Ð¾Ð¼Ð¸ÑÐ¸ÑÑÑÑ, Ð½Ð¾ Ð¼ÐµÐ¶Ð´Ñ Ð²Ð°Ð¼Ð¸ Ð±ÑÐ´ÑÐ¾ Ð½ÐµÐ²Ð¸Ð´Ð¸Ð¼Ð°Ñ ÑÑÐµÐ½Ð°?</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Why not AI -->
+    <section class="section section-dark" id="why-not-ai">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Ð¡Ð£Ð¢Ð¬ ÐÐ ÐÐÐÐÐÐ«</span>
+                <h2 class="section-title">ÐÐ¾ÑÐµÐ¼Ñ Ð½Ðµ ÑÐ°Ð±Ð¾ÑÐ°ÑÑ ÐÐ-Ð¿ÑÐ¸ÑÐ¾Ð»Ð¾Ð³Ð¸ Ð¸ ChatGPT</h2>
+                <div class="feature-card" style="margin-top: 32px;">
+                    <p style="margin-bottom: 16px; font-size: 1.15rem; color: var(--color-text-secondary);">
+                        ÐÐ¾ÑÐ¾Ð¼Ñ ÑÑÐ¾ Ð¾Ð½Ð¸ Ð²Ð¸Ð´ÑÑ ÑÐ¾Ð»ÑÐºÐ¾ Ð¾Ð´Ð½Ñ ÑÑÐ¾ÑÐ¾Ð½Ñ ÐºÐ¾Ð½ÑÐ»Ð¸ÐºÑÐ° â ÑÑ, ÐºÐ¾ÑÐ¾ÑÐ°Ñ Ðº Ð½Ð¸Ð¼ Ð¿ÑÐ¸ÑÐ»Ð°.<br>
+                        Ð Ð½ÐµÐ²Ð¾Ð»ÑÐ½Ð¾ Ð¿Ð¾Ð´Ð´ÐµÑÐ¶Ð¸Ð²Ð°ÑÑ ÐµÑ, ÑÑÐ¸Ð»Ð¸Ð²Ð°Ñ Ð¾ÑÑÑÐµÐ½Ð¸Ðµ Â«Ñ Ð¿ÑÐ°Ð²Â».
+                    </p>
+                    <p style="font-size: 1.15rem; color: var(--color-text-secondary);">
+                        ÐÐ¾ Ð² Ð»ÑÐ±Ð¾Ð¹ ÑÑÐ¾ÑÐµ ÐµÑÑÑ Ð´Ð²Ðµ ÑÑÐ¾ÑÐ¾Ð½Ñ.<br>
+                        ÐÐµÐ· Ð²ÑÐ¾ÑÐ¾Ð¹ ÐºÐ°ÑÑÐ¸Ð½Ñ Ð½ÐµÐ²Ð¾Ð·Ð¼Ð¾Ð¶Ð½Ð¾ ÑÐ°Ð·Ð¾Ð±ÑÐ°ÑÑÑÑ Ð¿Ð¾-Ð½Ð°ÑÑÐ¾ÑÑÐµÐ¼Ñ.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Offer -->
+    <section class="section section-offer" id="offer">
+        <div class="container">
+            <div class="offer-card">
+                <div class="offer-content">
+                    <span class="section-tag">Ð ÐÐ¨ÐÐÐÐ</span>
+                    <h2 class="section-title" style="margin-bottom: 24px;">ÐÑÐ¸Ð¼Ð¸ÑÐµÐ½Ð¸Ðµ â ÑÑÐ¾ ÑÐµÑÐ½Ð¾Ð»Ð¾Ð³Ð¸Ñ</h2>
+                    <p class="offer-text">
+                        Ð¡ÑÐ¾ÑÑ ÑÐµÐ´ÐºÐ¾ Ð²Ð¾Ð·Ð½Ð¸ÐºÐ°ÑÑ Ð¸Ð·-Ð·Ð° ÑÐ¾Ð±ÑÑÐ¸Ð¹.<br>
+                        Ð§Ð°ÑÐµ â Ð¸Ð·-Ð·Ð° ÑÐ¼Ð¾ÑÐ¸Ð¹, ÐºÐ¾ÑÐ¾ÑÑÐµ Ð¸Ñ ÑÐ¾Ð¿ÑÐ¾Ð²Ð¾Ð¶Ð´Ð°ÑÑ.
+                    </p>
+                    <p class="offer-text">
+                        ÐÑÐ³Ð¾Ð²Ð°ÑÐ¸Ð²Ð°ÑÑÑ Ð¸ Ð¿Ð¾Ð»ÑÑÐ°Ñ ÑÐ¿Ð¾ÐºÐ¾Ð¹Ð½ÑÐ¹ Ð²Ð·Ð³Ð»ÑÐ´ ÑÐ¾ ÑÑÐ¾ÑÐ¾Ð½Ñ, ÑÑÐ°Ð½Ð¾Ð²Ð¸ÑÑÑ Ð¿ÑÐ¾ÑÐµ Ð¾ÑÐ´ÐµÐ»Ð¸ÑÑ Ð¾Ð´Ð½Ð¾ Ð¾Ñ Ð´ÑÑÐ³Ð¾Ð³Ð¾ â Ð¸ Ð¾ÑÐ¿ÑÑÑÐ¸ÑÑ ÑÐ¸ÑÑÐ°ÑÐ¸Ñ.
+                    </p>
+                    <div class="offer-conclusion" style="margin-top: 32px; padding-top: 24px; border-top: 1px dashed var(--color-border); text-align: center;">
+                        <a href="#" class="btn btn-primary btn-lg" onclick="createSession(event)">
+                            <span>ÐÐµÐ´Ð¸Ð°ÑÐ¾Ñ â ÐÐ</span>
+                            <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                                <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- How it works -->
+    <section class="section" id="how-it-works">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Ð¨ÐÐ ÐÐ Ð¨ÐÐÐÐ</span>
+                <h2 class="section-title">ÐÐ°Ðº ÑÑÐ¾ ÑÐ°Ð±Ð¾ÑÐ°ÐµÑ</h2>
+            </div>
+            <div class="steps-grid">
+                <div class="step-card">
+                    <div class="step-number">01</div>
+                    <div class="step-icon">ðï¸</div>
+                    <div class="step-content">
+                        <h3>ÐÐ°Ð¶Ð´ÑÐ¹ ÑÐ°ÑÑÐºÐ°Ð¶ÐµÑ ÑÐ²Ð¾Ñ ÑÑÐ¾ÑÐ¾Ð½Ñ</h3>
+                        <p>ÐÐºÐ»ÑÑÐ°Ð¹ÑÐµ Ð¼Ð¸ÐºÑÐ¾ÑÐ¾Ð½ Ð¸ Ð² ÑÐ²Ð¾ÐµÐ¼ ÑÐµÐ¼Ð¿Ðµ ÑÐ°ÑÑÐºÐ°Ð·ÑÐ²Ð°Ð¹ÑÐµ Ð²Ð°ÑÑ ÑÐ°ÑÑÑ Ð¸ÑÑÐ¾ÑÐ¸Ð¸. ÐÐ°Ñ Ð¿Ð°ÑÑÐ½ÑÑ ÑÐ´ÐµÐ»Ð°ÐµÑ ÑÐ¾ Ð¶Ðµ ÑÐ°Ð¼Ð¾Ðµ.</p>
+                    </div>
+                </div>
+                <div class="step-connector">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                        <path d="M8 20H32M32 20L24 12M32 20L24 28" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">02</div>
+                    <div class="step-icon">ð§ </div>
+                    <div class="step-content">
+                        <h3>AI-Ð¼ÐµÐ´Ð¸Ð°ÑÐ¾Ñ ÑÐ°Ð·Ð±Ð¸ÑÐ°ÐµÑ ÑÐ¸ÑÑÐ°ÑÐ¸Ñ</h3>
+                        <p>Ð¡Ð¸ÑÑÐµÐ¼Ð° Ð°Ð½Ð°Ð»Ð¸Ð·Ð¸ÑÑÐµÑ Ð¾Ð±Ð° Ð²Ð·Ð³Ð»ÑÐ´Ð°, Ð½Ð°ÑÐ¾Ð´Ð¸Ñ ÐºÐ¾ÑÐµÐ½Ñ ÐºÐ¾Ð½ÑÐ»Ð¸ÐºÑÐ° Ð¸ Â«Ð¿ÐµÑÐµÐ²Ð¾Ð´Ð¸ÑÂ» ÑÐ¼Ð¾ÑÐ¸Ð¾Ð½Ð°Ð»ÑÐ½ÑÐµ Ð¾Ð±Ð²Ð¸Ð½ÐµÐ½Ð¸Ñ Ð² Ð¿Ð¾Ð½ÑÑÐ½ÑÐµ Ð¿Ð¾ÑÑÐµÐ±Ð½Ð¾ÑÑÐ¸.</p>
+                    </div>
+                </div>
+                <div class="step-connector">
+                    <svg width="40" height="40" viewBox="0 0 40 40" fill="none">
+                        <path d="M8 20H32M32 20L24 12M32 20L24 28" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                </div>
+                <div class="step-card">
+                    <div class="step-number">03</div>
+                    <div class="step-icon">ðï¸</div>
+                    <div class="step-content">
+                        <h3>ÐÐ»Ð°Ð½ Ð¿ÑÐ¸Ð¼Ð¸ÑÐµÐ½Ð¸Ñ</h3>
+                        <p>Â«ÐÐµÑÐµÐ²Ð¾Ð´Â» ÐºÐ°Ð¶Ð´Ð¾Ð³Ð¾ Ð²ÑÑÐºÐ°Ð·ÑÐ²Ð°Ð½Ð¸Ñ, ÑÑÐ¾ Ð½Ð° ÑÐ°Ð¼Ð¾Ð¼ Ð´ÐµÐ»Ðµ Ð²Ð°Ð¶Ð½Ð¾ Ð´Ð»Ñ Ð¾Ð±Ð¾Ð¸Ñ, Ð¸ ÐºÐ¾Ð½ÐºÑÐµÑÐ½ÑÐµ ÑÑÐ°Ð·Ñ Ð´Ð»Ñ Ð¿ÑÐ¸Ð¼Ð¸ÑÐµÐ½Ð¸Ñ.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Social proof -->
+    <section class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">ÐÑÐ·ÑÐ²Ñ</span>
+                <h2 class="section-title">ÐÐ°ÑÑ, ÐºÐ¾ÑÐ¾ÑÑÐµ Ð¿Ð¾Ð¼Ð¸ÑÐ¸Ð»Ð¸ÑÑ</h2>
+            </div>
+            <div class="carousel-wrapper">
+                <button class="carousel-btn prev" id="prevBtn" aria-label="ÐÑÐµÐ´ÑÐ´ÑÑÐ¸Ð¹ Ð¾ÑÐ·ÑÐ²">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M15 18l-6-6 6-6"/></svg>
+                </button>
+                <div class="carousel-container">
+                    <div class="testimonials-carousel" id="carouselTrack">
+                        <!-- Card 0 - New Review -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">â­â­â­â­â­</div>
+                            <p class="testimonial-text">Â«Ð§ÑÑÑ Ð½Ðµ ÑÐ°Ð·Ð²ÐµÐ»Ð¸ÑÑ Ñ Ð¶ÐµÐ½Ð¾Ð¹, Ð¿Ð¾ÐºÐ° Ñ Ð½Ðµ ÑÐ²Ð¸Ð´ÐµÐ», ÑÑÐ¾ Ð¾Ð½Ð° ÑÐ¾Ð²ÐµÑÑÐµÑÑÑ Ñ ChatGPT. ÐÐ¾ÐºÐ°Ð·Ð°Ð» ÐµÐ¹ Ð²Ð°Ñ ÑÐµÑÐ²Ð¸Ñ. Ð¢ÐµÐ¿ÐµÑÑ Ð¶Ð¸Ð²ÑÐ¼ Ð² Ð¼Ð¸ÑÐµ Ð½Ð°ÐºÐ¾Ð½ÐµÑ-ÑÐ¾. Ð¡Ð¿Ð°ÑÐ¸Ð±Ð¾.Â»</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar" style="background: linear-gradient(135deg, #e11d48, #f43f5e); color: #fff;">@</div>
+                                <div><strong>ÐÐ½Ð¾Ð½Ð¸Ð¼</strong><span>Ð²Ð¼ÐµÑÑÐµ 5 Ð»ÐµÑ</span></div>
+                            </div>
+                        </div>
+                        <!-- Card 1 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">â­â­â­â­â­</div>
+                            <p class="testimonial-text">Â«ÐÑ Ð½Ðµ ÑÐ°Ð·Ð³Ð¾Ð²Ð°ÑÐ¸Ð²Ð°Ð»Ð¸ 3 Ð´Ð½Ñ. ÐÐ°Ð¿Ð¾Ð»Ð½Ð¸Ð»Ð¸ Ð°Ð½ÐºÐµÑÑ â Ð¸ ÐºÐ¾Ð³Ð´Ð° Ð¿ÑÐ¾ÑÐ¸ÑÐ°Ð»Ð¸ "Ð¿ÐµÑÐµÐ²Ð¾Ð´" ÑÐ»Ð¾Ð² Ð´ÑÑÐ³ Ð´ÑÑÐ³Ð°, Ð¾Ð±Ð° Ð·Ð°Ð¿Ð»Ð°ÐºÐ°Ð»Ð¸. ÐÐºÐ°Ð·Ð°Ð»Ð¾ÑÑ, Ð¼Ñ ÑÐ¾ÑÐµÐ»Ð¸ Ð¾Ð´Ð½Ð¾Ð³Ð¾ Ð¸ ÑÐ¾Ð³Ð¾ Ð¶Ðµ, Ð¿ÑÐ¾ÑÑÐ¾ Ð³Ð¾Ð²Ð¾ÑÐ¸Ð»Ð¸ Ð½Ð° ÑÐ°Ð·Ð½ÑÑ ÑÐ·ÑÐºÐ°Ñ.Â»</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar" style="background: linear-gradient(135deg, #c4b5fd, #a78bfa); color: #1a1025;">Ð</div>
+                                <div><strong>ÐÐ½Ð½Ð° Ð¸ ÐÐ¼Ð¸ÑÑÐ¸Ð¹</strong><span>Ð²Ð¼ÐµÑÑÐµ 6 Ð»ÐµÑ</span></div>
+                            </div>
+                        </div>
+                        <!-- Card 2 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">â­â­â­â­â­</div>
+                            <p class="testimonial-text">Â«Ð¯ Ð´ÑÐ¼Ð°Ð»Ð°, ÑÑÐ¾ Ð¾Ð½ Ð¼ÐµÐ½Ñ Ð½Ðµ ÑÐµÐ½Ð¸Ñ. Ð Ð¾Ð½ Ð´ÑÐ¼Ð°Ð», ÑÑÐ¾ Ñ ÐµÐ³Ð¾ ÐºÐ¾Ð½ÑÑÐ¾Ð»Ð¸ÑÑÑ. Ð Ð°Ð·Ð±Ð¾Ñ Ð¿Ð¾ÐºÐ°Ð·Ð°Ð», ÑÑÐ¾ Ð¼Ñ Ð¾Ð±Ð° Ð±Ð¾Ð¸Ð¼ÑÑ Ð¿Ð¾ÑÐµÑÑÑÑ Ð´ÑÑÐ³ Ð´ÑÑÐ³Ð°. ÐÑÐµÐ½Ñ Ð¼Ð¾ÑÐ½Ð°Ñ ÑÑÑÐºÐ°.Â»</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar" style="background: linear-gradient(135deg, #fcd6bb, #f9a8d4); color: #1a1025;">Ð</div>
+                                <div><strong>ÐÐ°ÑÐ¸Ñ</strong><span>Ð²Ð¼ÐµÑÑÐµ 2 Ð³Ð¾Ð´Ð°</span></div>
+                            </div>
+                        </div>
+                        <!-- Card 3 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">â­â­â­â­â­</div>
+                            <p class="testimonial-text">Â«ÐÐ¾Ð¿ÑÐ¾Ð±Ð¾Ð²Ð°Ð»Ð¸ Ð²Ð¼ÐµÑÑÐ¾ Ð¿Ð¾ÑÐ¾Ð´Ð° Ðº Ð¿ÑÐ¸ÑÐ¾Ð»Ð¾Ð³Ñ â Ð·Ð° 10 Ð¼Ð¸Ð½ÑÑ Ð¿Ð¾Ð»ÑÑÐ¸Ð»Ð¸ ÑÐ¾, Ð´Ð¾ ÑÐµÐ³Ð¾ ÑÐ°Ð¼Ð¸ Ð±Ñ Ð½Ðµ Ð´Ð¾ÑÐ»Ð¸ Ð·Ð° Ð¼ÐµÑÑÑ. Ð¢ÐµÐ¿ÐµÑÑ Ð¸ÑÐ¿Ð¾Ð»ÑÐ·ÑÐµÐ¼ ÑÑÐ°Ð·Ñ-Ð¼Ð¾ÑÑÑ Ð¸Ð· ÑÐ°Ð·Ð±Ð¾ÑÐ° ÐºÐ°Ð¶Ð´ÑÐ¹ ÑÐ°Ð·.Â»</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar" style="background: linear-gradient(135deg, #bbf7d0, #6ee7b7); color: #1a1025;">Ð</div>
+                                <div><strong>ÐÐ¸ÑÐ¸Ð»Ð» Ð¸ ÐÐ»ÐµÑÑ</strong><span>Ð²Ð¼ÐµÑÑÐµ 4 Ð³Ð¾Ð´Ð°</span></div>
+                            </div>
+                        </div>
+                        <!-- Card 4 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">â­â­â­â­â­</div>
+                            <p class="testimonial-text">Â«Ð¡Ð¸Ð»ÑÐ½Ð¾ Ð¿Ð¾ÑÑÐ³Ð°Ð»Ð¸ÑÑ Ð¸Ð·-Ð·Ð° Ð±ÑÑÐ°. ChatGPT Ð´Ð°Ð²Ð°Ð» ÐºÐ°ÐºÐ¸Ðµ-ÑÐ¾ ÑÑÑÐ¸Ðµ ÑÐ¾Ð²ÐµÑÑ. Ð Ð·Ð´ÐµÑÑ ÑÐ¸ÑÑÐµÐ¼Ð° Ð´ÐµÐ¹ÑÑÐ²Ð¸ÑÐµÐ»ÑÐ½Ð¾ Ð²ÑÑÐ°ÑÐ¸Ð»Ð° Ð½Ð°ÑÑÐ¶Ñ ÑÐ¾, ÑÑÐ¾ Ð¼Ñ Ð±Ð¾ÑÐ»Ð¸ÑÑ ÑÐºÐ°Ð·Ð°ÑÑ Ð´ÑÑÐ³ Ð´ÑÑÐ³Ñ.Â»</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar" style="background: linear-gradient(135deg, #c4b5fd, #a78bfa); color: #1a1025;">Ð¡</div>
+                                <div><strong>Ð¡ÐµÑÐ³ÐµÐ¹</strong><span>Ð²Ð¼ÐµÑÑÐµ 1 Ð³Ð¾Ð´</span></div>
+                            </div>
+                        </div>
+                        <!-- Card 5 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">â­â­â­â­â­</div>
+                            <p class="testimonial-text">Â«ÐÐ°Ð¼ Ð±ÑÐ»Ð¾ ÑÐ°Ðº ÑÑÑÐ´Ð½Ð¾ Ð¼Ð¸ÑÐ¸ÑÑÑÑ Ð¿ÐµÑÐ²ÑÐ¼Ð¸. ÐÐ Ð²ÑÑÑÑÐ¿Ð¸Ð» ÐºÐ°Ðº Ð¸Ð´ÐµÐ°Ð»ÑÐ½ÑÐ¹ ÑÑÐ´ÑÑ, ÐºÐ¾ÑÐ¾ÑÑÐ¹ Ð½Ð¸ÐºÐ¾Ð³Ð¾ Ð½Ðµ Ð¾ÑÑÐ´Ð¸Ð». ÐÑÐ¾ÑÐ¸ÑÐ°Ð»Ð¸ Ð¿Ð»Ð°Ð½ Ð¸ Ð¿ÑÐ¾ÑÑÐ¾ Ð¾Ð±Ð½ÑÐ»Ð¸ÑÑ.Â»</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar" style="background: linear-gradient(135deg, #fcd6bb, #f9a8d4); color: #1a1025;">Ð</div>
+                                <div><strong>ÐÐ»ÑÐ³Ð° Ð¸ ÐÐ³Ð¾ÑÑ</strong><span>Ð²Ð¼ÐµÑÑÐµ 3 Ð³Ð¾Ð´Ð°</span></div>
+                            </div>
+                        </div>
+                        <!-- Card 6 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">â­â­â­â­â­</div>
+                            <p class="testimonial-text">Â«ÐÐ±ÑÑÐ½Ð¾ Ð¼Ñ Ð¾ÑÑÐ¼ Ð´ÑÑÐ³ Ð½Ð° Ð´ÑÑÐ³Ð°, Ð¿Ð¾ÐºÐ° Ð½Ðµ ÑÑÑÐ°Ð½ÐµÐ¼. Ð¤Ð¾ÑÐ¼Ð°Ñ Ð·Ð°Ð¿Ð¸ÑÐ¸ Ð°ÑÐ´Ð¸Ð¾ Ð¿Ð¾ Ð¾ÑÐ´ÐµÐ»ÑÐ½Ð¾ÑÑÐ¸ Ð·Ð°ÑÑÐ°Ð²Ð¸Ð» Ð½Ð°Ñ Ð½Ð°ÐºÐ¾Ð½ÐµÑ-ÑÐ¾ Ð³Ð¾Ð²Ð¾ÑÐ¸ÑÑ ÐºÐ¾Ð½ÑÑÑÑÐºÑÐ¸Ð²Ð½Ð¾. ÐÑÐµÐ½Ñ Ð¿Ð¾Ð¼Ð¾Ð³Ð»Ð¾.Â»</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar" style="background: linear-gradient(135deg, #bbf7d0, #6ee7b7); color: #1a1025;">Ð</div>
+                                <div><strong>ÐÐ¸ÐºÑÐ¾Ñ</strong><span>Ð²Ð¼ÐµÑÑÐµ 5 Ð»ÐµÑ</span></div>
+                            </div>
+                        </div>
+                        <!-- Card 7 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">â­â­â­â­</div>
+                            <p class="testimonial-text">Â«ÐÐµ Ð¾Ð¶Ð¸Ð´Ð°Ð», ÑÑÐ¾ Ð¼Ð°ÑÐ¸Ð½Ð° ÑÐ¼Ð¾Ð¶ÐµÑ Ð¿Ð¾Ð½ÑÑÑ Ð½Ð°ÑÐ¸ Ð·Ð°Ð¿ÑÑÐ°Ð½Ð½ÑÐµ ÑÐ¼Ð¾ÑÐ¸Ð¸ Ð»ÑÑÑÐµ Ð½Ð°Ñ ÑÐ°Ð¼Ð¸Ñ. ÐÑÐµÐ½Ñ ÐºÑÑÑÐ¾Ð¹ Ð¸Ð½ÑÑÑÑÐ¼ÐµÐ½Ñ, ÐºÐ¾Ð³Ð´Ð° ÑÐ¶Ðµ Ð¾Ð¿ÑÑÐºÐ°ÑÑÑÑ ÑÑÐºÐ¸.Â»</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar" style="background: linear-gradient(135deg, #c4b5fd, #a78bfa); color: #1a1025;">Ð</div>
+                                <div><strong>ÐÐ°Ð²ÐµÐ» Ð¸ ÐÑÐ°</strong><span>Ð²Ð¼ÐµÑÑÐµ 8 Ð»ÐµÑ</span></div>
+                            </div>
+                        </div>
+                        <!-- Card 8 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">â­â­â­â­â­</div>
+                            <p class="testimonial-text">Â«Ð­ÑÐ¾ Ð¼Ð°Ð³Ð¸Ñ. ÐÑÐ´ÑÐ¾ ÑÑÐ¾Ð´Ð¸Ð»Ð¸ Ð½Ð° Ð¿Ð°ÑÐ½ÑÑ ÑÐµÑÑÐ¸Ñ Ðº Ð¿ÑÐ¸ÑÐ¾Ð°Ð½Ð°Ð»Ð¸ÑÐ¸ÐºÑ. Ð¢Ð¾Ð»ÑÐºÐ¾ Ð±ÑÑÑÑÐµÐµ, Ð°Ð½Ð¾Ð½Ð¸Ð¼Ð½Ð¾ Ð¸ Ð¿ÑÑÐ¼Ð¾ Ð² ÑÐµÐ»ÐµÑÐ¾Ð½Ðµ, Ð¿Ð¾ÐºÐ° ÐµÑÐ°Ð»Ð¸ Ð² Ð¼ÐµÑÑÐ¾.Â»</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar" style="background: linear-gradient(135deg, #fcd6bb, #f9a8d4); color: #1a1025;">Ð</div>
+                                <div><strong>ÐÐºÐ°ÑÐµÑÐ¸Ð½Ð°</strong><span>Ð²Ð¼ÐµÑÑÐµ 2.5 Ð³Ð¾Ð´Ð°</span></div>
+                            </div>
+                        </div>
+                        <!-- Card 9 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">â­â­â­â­â­</div>
+                            <p class="testimonial-text">Â«ÐÑÐ¶ Ð½Ð¸ÐºÐ¾Ð³Ð´Ð° Ð±Ñ Ð½Ðµ Ð¿Ð¾ÑÐµÐ» Ðº Ð¼Ð¾Ð·Ð³Ð¾Ð¿ÑÐ°Ð²Ñ. Ð ÑÑÑ Ñ Ð¿ÑÐ¾ÑÑÐ¾ ÑÐºÐ¸Ð½ÑÐ»Ð° ÐµÐ¼Ñ ÑÑÑÐ»ÐºÑ. Ð§ÐµÑÐµÐ· 15 Ð¼Ð¸Ð½ÑÑ ÐºÐ¾Ð½ÑÐ»Ð¸ÐºÑ Ð±ÑÐ» Ð¸ÑÑÐµÑÐ¿Ð°Ð½. Ð¡Ð¿Ð°ÑÐ¸Ð±Ð¾ Ð¾Ð³ÑÐ¾Ð¼Ð½Ð¾Ðµ!Â»</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar" style="background: linear-gradient(135deg, #bbf7d0, #6ee7b7); color: #1a1025;">Ð</div>
+                                <div><strong>ÐÐµÐ½Ð°</strong><span>Ð²Ð¼ÐµÑÑÐµ 7 Ð»ÐµÑ</span></div>
+                            </div>
+                        </div>
+                        <!-- Card 10 -->
+                        <div class="testimonial-card">
+                            <div class="testimonial-stars">â­â­â­â­â­</div>
+                            <p class="testimonial-text">Â«Ð¢ÐµÐ¿ÐµÑÑ Ð²ÑÐµ Ð½Ð°ÑÐ¸ ÑÐµÑÑÑÐ·Ð½ÑÐµ ÑÐ°Ð·Ð½Ð¾Ð³Ð»Ð°ÑÐ¸Ñ ÑÐµÑÐ°ÐµÐ¼ ÑÐ¾Ð»ÑÐºÐ¾ ÑÐµÑÐµÐ· ÑÑÐ¾Ð³Ð¾ Ð±Ð¾ÑÐ°. Ð¡Ð¾ÑÑÐ°Ð½ÑÐµÑ Ð½ÐµÑÐ²Ñ, Ð²ÑÐµÐ¼Ñ Ð¸, Ð³Ð»Ð°Ð²Ð½Ð¾Ðµ, ÑÐ²Ð°Ð¶ÐµÐ½Ð¸Ðµ Ð´ÑÑÐ³ Ðº Ð´ÑÑÐ³Ñ.Â»</p>
+                            <div class="testimonial-author">
+                                <div class="testimonial-avatar" style="background: linear-gradient(135deg, #c4b5fd, #a78bfa); color: #1a1025;">Ð</div>
+                                <div><strong>ÐÐµÐ½Ð¸Ñ Ð¸ ÐÐ»Ð¸Ð½Ð°</strong><span>Ð²Ð¼ÐµÑÑÐµ 4 Ð³Ð¾Ð´Ð°</span></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn next" id="nextBtn" aria-label="Ð¡Ð»ÐµÐ´ÑÑÑÐ¸Ð¹ Ð¾ÑÐ·ÑÐ²">
+                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 18l6-6-6-6"/></svg>
+                </button>
+            </div>
+            
+            <div class="review-form-trigger">
+                <a href="#review-modal" class="btn btn-ghost" onclick="document.getElementById('reviewModal').classList.add('active'); event.preventDefault();">ÐÑÑÐ°Ð²Ð¸ÑÑ Ð¾ÑÐ·ÑÐ²</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Review Modal -->
+    <div class="modal-overlay" id="reviewModal">
+        <div class="modal">
+            <button class="modal-close" onclick="document.getElementById('reviewModal').classList.remove('active')">&times;</button>
+            <div class="modal-header">
+                <h2>ÐÑÑÐ°Ð²Ð¸ÑÑ Ð¾ÑÐ·ÑÐ²</h2>
+                <p>ÐÑ ÑÐµÐ½Ð¸Ð¼ Ð»ÑÐ±ÑÑ Ð¾Ð±ÑÐ°ÑÐ½ÑÑ ÑÐ²ÑÐ·Ñ</p>
+            </div>
+            <form id="reviewForm" class="review-form">
+                <div class="form-group">
+                    <input type="text" name="name" class="form-input" placeholder="ÐÐ°ÑÐ¸ Ð¸Ð¼ÐµÐ½Ð° (Ð½Ð°Ð¿ÑÐ¸Ð¼ÐµÑ, ÐÐ½Ð½Ð° Ð¸ ÐÐ¼Ð¸ÑÑÐ¸Ð¹)" required>
+                </div>
+                <div class="form-group">
+                    <input type="text" name="time" class="form-input" placeholder="Ð¡ÐºÐ¾Ð»ÑÐºÐ¾ Ð²Ñ Ð²Ð¼ÐµÑÑÐµ? (Ð½Ð°Ð¿ÑÐ¸Ð¼ÐµÑ, 2 Ð³Ð¾Ð´Ð°)" required>
+                </div>
+                <div class="form-group">
+                    <textarea name="review" class="form-input" placeholder="Ð Ð°ÑÑÐºÐ°Ð¶Ð¸ÑÐµ, ÐºÐ°Ðº Ð¿ÑÐ¾ÑÐµÐ» ÑÐ°Ð·Ð±Ð¾Ñ Ð¸ ÑÑÐ¾ Ð²Ñ Ð¿Ð¾Ð½ÑÐ»Ð¸" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary" style="width: 100%;">
+                    <span>Ð£Ð»ÐµÑÐµÐ»Ð¾</span>
+                </button>
+            </form>
+            <div id="reviewResult" class="review-result"></div>
+        </div>
+    </div>
+
+    <!-- CTA -->
+    <section class="section section-cta" id="start">
+        <div class="container">
+            <div class="cta-card">
+                <div class="cta-glow"></div>
+                <img src="logo.png" alt="" class="cta-logo">
+                <h2 class="cta-title">ÐÐ¾ÑÐ¾Ð²Ñ ÑÐ°Ð·Ð¾Ð±ÑÐ°ÑÑ ÐºÐ¾Ð½ÑÐ»Ð¸ÐºÑ?</h2>
+                <p class="cta-subtitle">Ð­ÑÐ¾ Ð·Ð°Ð¹Ð¼ÑÑ 3â5 Ð¼Ð¸Ð½ÑÑ. Ð ÐµÐ·ÑÐ»ÑÑÐ°Ñ Ð¿Ð¾ÑÐ²Ð¸ÑÑÑ Ð² ÑÐ¾Ð¼ Ð¶Ðµ
+                    Ð¾ÐºÐ½Ðµ Ð² ÑÐµÑÐµÐ½Ð¸Ðµ Ð½ÐµÑÐºÐ¾Ð»ÑÐºÐ¸Ñ Ð¼Ð¸Ð½ÑÑ.</p>
+                <div class="cta-buttons">
+                    <a href="#" class="btn btn-primary btn-lg" id="cta-form-link" onclick="createSession(event)">
+                        <span>ÐÐ°ÑÐ°ÑÑ ÑÐ°Ð·Ð±Ð¾Ñ</span>
+                        <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+                            <path d="M4 10H16M16 10L11 5M16 10L11 15" stroke="currentColor" stroke-width="2"
+                                stroke-linecap="round" stroke-linejoin="round" />
+                        </svg>
+                    </a>
+                </div>
+                <p class="cta-note">ÐÐ½Ð¾Ð½Ð¸Ð¼Ð½Ð¾. ÐÐµÐ· ÑÑÐ°ÑÑÐ¸Ñ ÑÐµÐ»Ð¾Ð²ÐµÐºÐ°. ÐÐ¾ÐºÐ° Ð±ÐµÑÐ¿Ð»Ð°ÑÐ½Ð¾.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section" id="faq">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">Ð§Ð°ÑÑÑÐµ Ð²Ð¾Ð¿ÑÐ¾ÑÑ</span>
+                <h2 class="section-title">FAQ</h2>
+            </div>
+            <div class="faq-list">
+                <details class="faq-item" id="faq-1">
+                    <summary class="faq-question">
+                        Ð­ÑÐ¾ Ð·Ð°Ð¼ÐµÐ½ÑÐµÑ Ð¿ÑÐ¸ÑÐ¾Ð»Ð¾Ð³Ð°?
+                        <span class="faq-icon">+</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>ÐÐµÑ, Ð¸ Ð¼Ñ Ð½Ðµ Ð¿ÑÐµÑÐµÐ½Ð´ÑÐµÐ¼ Ð½Ð° ÑÑÐ¾. Ð­ÑÐ¾ Ð±ÑÑÑÑÑÐ¹ Ð¸Ð½ÑÑÑÑÐ¼ÐµÐ½Ñ Ð¿ÐµÑÐ²Ð¾Ð¹ Ð¿Ð¾Ð¼Ð¾ÑÐ¸ â ÐºÐ°Ðº Ð¿Ð»Ð°ÑÑÑÑÑ, Ð° Ð½Ðµ
+                            Ð¾Ð¿ÐµÑÐ°ÑÐ¸Ñ. ÐÑÐ»Ð¸ ÐºÐ¾Ð½ÑÐ»Ð¸ÐºÑ Ð³Ð»ÑÐ±Ð¾ÐºÐ¸Ð¹ Ð¸ Ð¿Ð¾Ð²ÑÐ¾ÑÑÑÑÐ¸Ð¹ÑÑ, Ð¼Ñ ÑÐµÐºÐ¾Ð¼ÐµÐ½Ð´ÑÐµÐ¼ Ð¾Ð±ÑÐ°ÑÐ¸ÑÑÑÑ Ðº ÑÐµÐ¼ÐµÐ¹Ð½Ð¾Ð¼Ñ
+                            Ð¿ÑÐ¸ÑÐ¾Ð»Ð¾Ð³Ñ. ÐÐ¾ Ð´Ð»Ñ ÑÐµÑ ÑÐ»ÑÑÐ°ÐµÐ², ÐºÐ¾Ð³Ð´Ð° Ð²Ñ Ð·Ð°ÑÑÑÑÐ»Ð¸ Ð² Ð¼Ð¾Ð¼ÐµÐ½ÑÐµ Ð¸ Ð½Ðµ Ð¼Ð¾Ð¶ÐµÑÐµ Ð½Ð°ÑÐ°ÑÑ ÑÐ°Ð·Ð³Ð¾Ð²Ð¾Ñ â
+                            Â«ÐÑÐ¸Ð¼Ð¸ÑÐ¸ÑÐµÐ»ÑÐ½Ð°ÑÂ» Ð¿Ð¾Ð¼Ð¾Ð³Ð°ÐµÑ ÑÐ´ÐµÐ»Ð°ÑÑ Ð¿ÐµÑÐ²ÑÐ¹ ÑÐ°Ð³.</p>
+                    </div>
+                </details>
+                <details class="faq-item" id="faq-2">
+                    <summary class="faq-question">
+                        Ð ÐºÑÐ¾ ÑÐ¸ÑÐ°ÐµÑ Ð½Ð°ÑÐ¸ Ð¾ÑÐ²ÐµÑÑ?
+                        <span class="faq-icon">+</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>ÐÐ¸ÐºÑÐ¾ Ð¸Ð· Ð»ÑÐ´ÐµÐ¹ Ð½Ðµ ÑÐ¸ÑÐ°ÐµÑ Ð²Ð°ÑÐ¸ Ð¾ÑÐ²ÐµÑÑ. ÐÑ Ð¾Ð±ÑÐ°Ð±Ð°ÑÑÐ²Ð°ÐµÑ AI-ÑÐ¸ÑÑÐµÐ¼Ð° Ð°Ð²ÑÐ¾Ð¼Ð°ÑÐ¸ÑÐµÑÐºÐ¸. ÐÑ Ð½Ðµ
+                            ÑÐ¾ÑÑÐ°Ð½ÑÐµÐ¼ Ð¿ÐµÑÑÐ¾Ð½Ð°Ð»ÑÐ½ÑÐµ Ð´Ð°Ð½Ð½ÑÐµ Ð¸ Ð½Ðµ Ð¿ÑÐ¸Ð²ÑÐ·ÑÐ²Ð°ÐµÐ¼ Ð¾ÑÐ²ÐµÑÑ Ðº Ð»Ð¸ÑÐ½Ð¾ÑÑÐ¸. ÐÐ¾ÑÐ»Ðµ Ð¾ÑÐ¿ÑÐ°Ð²ÐºÐ¸ ÑÐµÐ·ÑÐ»ÑÑÐ°ÑÐ°
+                            Ð²Ð°ÑÐ¸ Ð´Ð°Ð½Ð½ÑÐµ ÑÐ´Ð°Ð»ÑÑÑÑÑ.</p>
+                    </div>
+                </details>
+                <details class="faq-item" id="faq-3">
+                    <summary class="faq-question">
+                        Ð§ÑÐ¾ ÐµÑÐ»Ð¸ Ð¿Ð°ÑÑÐ½ÑÑ Ð½Ðµ ÑÐ¾ÑÐµÑ Ð·Ð°Ð¿Ð¾Ð»Ð½ÑÑÑ?
+                        <span class="faq-icon">+</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>ÐÑ Ð¼Ð¾Ð¶ÐµÑÐµ ÑÑÐ³ÑÐ°ÑÑ Ð¾Ð±Ðµ ÑÐ¾Ð»Ð¸ â ÑÐ°ÑÑÐºÐ°Ð·Ð°ÑÑ Ð¸ ÑÐ²Ð¾Ñ, Ð¸ ÐµÐ³Ð¾/ÐµÑ ÑÑÐ¾ÑÐ¾Ð½Ñ, ÐºÐ°Ðº Ð²Ñ ÐµÑ Ð¿Ð¾Ð½Ð¸Ð¼Ð°ÐµÑÐµ.
+                            Ð ÐµÐ·ÑÐ»ÑÑÐ°Ñ Ð±ÑÐ´ÐµÑ Ð¼ÐµÐ½ÐµÐµ ÑÐ¾ÑÐ½ÑÐ¼, Ð½Ð¾ Ð²ÑÑ ÑÐ°Ð²Ð½Ð¾ Ð¿Ð¾Ð»ÐµÐ·Ð½ÑÐ¼: Ð²Ñ Ð¿Ð¾Ð»ÑÑÐ¸ÑÐµ Ð¿ÐµÑÐµÑÐ¾ÑÐ¼ÑÐ»Ð¸ÑÐ¾Ð²Ð°Ð½Ð½ÑÐ¹ Ð²Ð·Ð³Ð»ÑÐ´
+                            Ð¸ Ð¿Ð¾Ð´ÑÐºÐ°Ð·ÐºÐ¸ Ð´Ð»Ñ Ð½Ð°ÑÐ°Ð»Ð° ÑÐ°Ð·Ð³Ð¾Ð²Ð¾ÑÐ°. ÐÑÐ¾ÑÑÐ¾ Ð¾ÑÐºÑÐ¾Ð¹ÑÐµ Ð¿Ð¾Ð»ÑÑÐµÐ½Ð½ÑÑ ÑÑÑÐ»ÐºÑ Ð² Ð½Ð¾Ð²Ð¾Ð¼ Ð¾ÐºÐ½Ðµ Ð² ÑÐµÐ¶Ð¸Ð¼Ðµ Ð¸Ð½ÐºÐ¾Ð³Ð½Ð¸ÑÐ¾ Ð¸Ð»Ð¸ Ð² Ð´ÑÑÐ³Ð¾Ð¼ Ð±ÑÐ°ÑÐ·ÐµÑÐµ.</p>
+                    </div>
+                </details>
+                <details class="faq-item" id="faq-4">
+                    <summary class="faq-question">
+                        Ð¡ÐºÐ¾Ð»ÑÐºÐ¾ ÑÑÐ¾ ÑÑÐ¾Ð¸Ñ?
+                        <span class="faq-icon">+</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>Ð¡ÐµÐ¹ÑÐ°Ñ, Ð½Ð° ÑÑÐ°Ð¿Ðµ Ð·Ð°Ð¿ÑÑÐºÐ°, Ð²ÑÐµ ÑÐ°Ð·Ð±Ð¾ÑÑ Ð±ÐµÑÐ¿Ð»Ð°ÑÐ½Ñ. ÐÐ¾Ð·Ð´Ð½ÐµÐµ ÑÐµÑÐ²Ð¸Ñ Ð±ÑÐ´ÐµÑ Ð¿ÐµÑÐµÐ²ÐµÐ´ÑÐ½ Ð½Ð° Ð¿Ð»Ð°ÑÐ½ÑÑ Ð¾ÑÐ½Ð¾Ð²Ñ (299 â½ Ð·Ð° ÑÐµÑÑÐ¸Ñ).</p>
+                    </div>
+                </details>
+                <details class="faq-item" id="faq-5">
+                    <summary class="faq-question">
+                        Ð­ÑÐ¾ ÑÐ°Ð±Ð¾ÑÐ°ÐµÑ Ð´Ð»Ñ Ð´ÑÑÐ·ÐµÐ¹ / ÐºÐ¾Ð»Ð»ÐµÐ³ / ÑÐ¾Ð´Ð¸ÑÐµÐ»ÐµÐ¹?
+                        <span class="faq-icon">+</span>
+                    </summary>
+                    <div class="faq-answer">
+                        <p>ÐÐ°! Ð¥Ð¾ÑÑ Ð¼Ñ ÑÐ°Ð·ÑÐ°Ð±Ð¾ÑÐ°Ð»Ð¸ ÑÐµÑÐ²Ð¸Ñ Ñ ÑÐ¾ÐºÑÑÐ¾Ð¼ Ð½Ð° Ð¿Ð°ÑÑ, Ð¾Ð½ ÑÐ°Ð±Ð¾ÑÐ°ÐµÑ Ð´Ð»Ñ Ð»ÑÐ±ÑÑ ÐºÐ¾Ð½ÑÐ»Ð¸ÐºÑÐ¾Ð² Ð¼ÐµÐ¶Ð´Ñ
+                            Ð´Ð²ÑÐ¼Ñ Ð»ÑÐ´ÑÐ¼Ð¸. ÐÑÐ¾ÑÑÐ¾ ÑÐºÐ°Ð¶Ð¸ÑÐµ, ÐºÐ°ÐºÐ¸Ðµ Ñ Ð²Ð°Ñ Ð¾ÑÐ½Ð¾ÑÐµÐ½Ð¸Ñ, Ð¸ ÑÐ¸ÑÑÐµÐ¼Ð° Ð°Ð´Ð°Ð¿ÑÐ¸ÑÑÐµÑ ÑÐµÐºÐ¾Ð¼ÐµÐ½Ð´Ð°ÑÐ¸Ð¸.</p>
+                    </div>
+                </details>
+            </div>
+        </div>
+    </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-inner">
+                <div class="footer-brand">
+                    <img src="logo.png" alt="ÐÑÐ¸Ð¼Ð¸ÑÐ¸ÑÐµÐ»ÑÐ½Ð°Ñ" class="footer-logo">
+                    <span>ÐÑÐ¸Ð¼Ð¸ÑÐ¸ÑÐµÐ»ÑÐ½Ð°Ñ</span>
+                </div>
+                <div class="footer-developer">
+                    <a href="https://t.me/mytnikoff" target="_blank" rel="noopener noreferrer" class="dev-link">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="tg-icon">
+                            <path d="M22 2L11 13"/>
+                            <path d="M22 2L15 22L11 13L2 9L22 2Z"/>
+                        </svg>
+                        <span>Ð¡Ð²ÑÐ·Ð°ÑÑÑÑ Ñ ÑÐ°Ð·ÑÐ°Ð±Ð¾ÑÑÐ¸ÐºÐ¾Ð¼</span>
+                    </a>
+                </div>
+                <p class="footer-copy">Â© 2026 ÐÑÐ¸Ð¼Ð¸ÑÐ¸ÑÐµÐ»ÑÐ½Ð°Ñ. Ð¡ÐµÑÐ²Ð¸Ñ Ð½Ðµ Ð·Ð°Ð¼ÐµÐ½ÑÐµÑ Ð¿ÑÐ¾ÑÐµÑÑÐ¸Ð¾Ð½Ð°Ð»ÑÐ½ÑÑ Ð¿ÑÐ¸ÑÐ¾Ð»Ð¾Ð³Ð¸ÑÐµÑÐºÑÑ Ð¿Ð¾Ð¼Ð¾ÑÑ.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        function createSession(e) {
+            e.preventDefault();
+            const chars = 'abcdefghijkmnpqrstuvwxyz23456789';
+            let id = '';
+            for (let i = 0; i < 10; i++) {
+                id += chars.charAt(Math.floor(Math.random() * chars.length));
+            }
+            // Mark as creator in localStorage
+            const created = JSON.parse(localStorage.getItem('peacemaker_created') || '[]');
+            created.push(id);
+            localStorage.setItem('peacemaker_created', JSON.stringify(created));
+            localStorage.setItem('peacemaker_' + id, JSON.stringify({ role: 'creator', status: 'recording' }));
+            window.location.href = 'session.html?s=' + id;
+        }
+    </script>
+</body>
+
+</html>

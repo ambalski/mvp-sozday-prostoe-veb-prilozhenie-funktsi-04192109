@@ -1,0 +1,11 @@
+{
+  "task": "создай простое веб-приложение\nфункции:\n- пользователь загружает файл txt в специально ответенное поле (назови красиво)\n- система анализирует файл и выкатывает такой расклад:\nа) кто разговаривал\nб) основные инсайты\nв) к чему пришли",
+  "mode": "web",
+  "project_dir": "/Users/artemmytnikov/Yandex.Disk.localized/ai-builder/projects/20260419_210917_sozday-prostoe-veb-prilozhenie-funktsii-",
+  "repo_name": "mvp-sozday-prostoe-veb-prilozhenie-funktsi-04192109",
+  "service_name": "mvp-sozday-prostoe-veb-p-04192109",
+  "status": "success",
+  "returncode": 0,
+  "timeout": false,
+  "updated_at": "2026-04-19T21:09:49.913464"
+}

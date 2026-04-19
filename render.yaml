@@ -1,0 +1,7 @@
+services:
+  - type: web
+    name: mvp-sozday-prostoe-veb-p-04192109
+    env: python
+    plan: starter
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app
